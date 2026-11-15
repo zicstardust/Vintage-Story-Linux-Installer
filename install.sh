@@ -1,5 +1,5 @@
 #!/bin/bash
-DEFAULT_VERSION="1.21.6"
+DEFAULT_VERSION="1.22.7"
 DEFAULT_GAME_DIR="$HOME/.local/share"
 DEFAULT_GAME_DATA_DIR="$HOME/.config/VintagestoryData"
 
@@ -70,9 +70,9 @@ cd "$GAME_DIR/vintagestory/dotnet"
 if awk "BEGIN {exit !($VERSION < 1.21)}"; then
     DOTNET_VERSION="7.0.20"
 elif [[ "$VERSION" == 1.21* ]]; then 
-    DOTNET_VERSION="8.0.28"
+    DOTNET_VERSION="8.0.34"
 else
-    DOTNET_VERSION="10.0.9"
+    DOTNET_VERSION="10.0.15"
 fi
 
 if [[ $(uname -m) == "aarch64" ]]; then
