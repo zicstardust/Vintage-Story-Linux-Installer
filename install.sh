@@ -1,5 +1,5 @@
 #!/bin/bash
-DEFAULT_VERSION="1.22.7"
+DEFAULT_VERSION="1.22.8"
 DEFAULT_GAME_DIR="$HOME/.local/share"
 DEFAULT_GAME_DATA_DIR="$HOME/.config/VintagestoryData"
 
