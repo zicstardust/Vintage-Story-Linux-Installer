@@ -72,7 +72,7 @@ if awk "BEGIN {exit !($VERSION < 1.21)}"; then
 elif [[ "$VERSION" == 1.21* ]]; then 
     DOTNET_VERSION="8.0.34"
 else
-    DOTNET_VERSION="10.0.15"
+    DOTNET_VERSION="10.0.16"
 fi
 
 if [[ $(uname -m) == "aarch64" ]]; then
